@@ -268,7 +268,3 @@ The current wall clock is not used as a demo-time override. Calling-hours behavi
 ## Production hardening
 
 Replace the demo header with authentication and workspace authorisation; protect wallet crediting; add TLS, rate limits, audit logging, retention/deletion policies, encrypted secrets, provider webhooks and reconciliation; use a mature queue if throughput requires it; add database backups and migration rollback practice; and require a provider contract for idempotent placement, hangup, status lookup, and DNC propagation. Real speech quality, Hindi/Bengali pronunciation, and carrier behaviour require listening tests and measured provider integrations.
-
-## Interview note
-
-The separately prepared, fact-bounded project note is in [docs/interview-notes.md](docs/interview-notes.md). The supplied context contained verified facts for the NorthCap University IRO Smart Kiosk but not for UnReel or another AI project, so the second section intentionally avoids invented claims.
