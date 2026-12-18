@@ -1,0 +1,10 @@
+node_modules/
+.pnpm-store/
+dist/
+.env
+coverage/
+artifacts/
+*.wav
+voice-demo-error.txt
+*.log
+.DS_Store
